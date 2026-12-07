@@ -1,0 +1,11 @@
+{
+  "name": "cinematic-portfolio",
+  "owner": { "name": "Jan Mráz" },
+  "plugins": [
+    {
+      "name": "cinematic-portfolio",
+      "source": "./",
+      "description": "Interviews you and builds a cinematic, scroll-driven portfolio website."
+    }
+  ]
+}
