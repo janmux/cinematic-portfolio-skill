@@ -14,7 +14,7 @@ Claude interviews you, then builds a cinematic, Apple-style, scroll-driven perso
 
 **Claude Code: plugin marketplace**
 ```
-/plugin marketplace add <your-github-user>/cinematic-portfolio-skill
+/plugin marketplace add janmux/cinematic-portfolio-skill
 /plugin install cinematic-portfolio@cinematic-portfolio
 ```
 
