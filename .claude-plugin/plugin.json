@@ -1,0 +1,6 @@
+{
+  "name": "cinematic-portfolio",
+  "description": "Interviews you (social accounts, CV, photo, logo, story, projects) and builds a cinematic, Apple-style, scroll-driven portfolio website.",
+  "version": "1.0.0",
+  "author": { "name": "Jan Mráz" }
+}
